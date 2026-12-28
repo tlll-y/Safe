@@ -1,0 +1,55 @@
+# Секреты и настройки машины
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Данные приложения
+.local/
+.smoke_passed
+.training_smoke_passed
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.wav
+*.webm
+*.m4a
+*.ogg
+*.mp3
+*.log
+
+# Зависимости, кэши и сборки
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+node_modules/
+
+# Редакторы, служебные папки и архивы
+.DS_Store
+.vscode/
+.idea/
+.codex/
+.agents/
+.aws/
+output/
+reports/
+backups/
+*.zip
+*.patch

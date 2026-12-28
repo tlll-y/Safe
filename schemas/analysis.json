@@ -1,0 +1,51 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "type": "string",
+      "enum": [
+        "clarify",
+        "final"
+      ]
+    },
+    "risk": {
+      "type": "string",
+      "enum": [
+        "high",
+        "check",
+        "insufficient"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "clues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "question": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind",
+    "risk",
+    "summary",
+    "clues",
+    "steps",
+    "question",
+    "limitations"
+  ]
+}
